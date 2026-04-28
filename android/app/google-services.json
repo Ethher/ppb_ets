@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "952862676815",
+    "project_id": "ets-marketplace",
+    "storage_bucket": "ets-marketplace.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:952862676815:android:e3410df470c04970d9d73a",
+        "android_client_info": {
+          "package_name": "com.example.ets_marketplace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJHeIONyyBcfPyu9KrTAvKtNMt8fw0DvE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
